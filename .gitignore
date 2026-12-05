@@ -1,0 +1,39 @@
+# Secrets & configuration locale (ne JAMAIS commiter .env)
+.env
+.env.*
+!.env.example
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Caches Python & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Base SQLite locale et fichiers WAL/SHM
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Données CSV d'entrée et rapports générés
+*.csv
+output_classified.csv
+compare_search_report.csv
+eval_errors.csv
+
+# Logs & fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
